@@ -1,0 +1,299 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons>
+  <addon id="pvr.satip" version="0.1.17" name="SAT&gt;IP Client" provider-name="blauesgruen (based on work by nightik and Ross Nicholson)">
+    <requires>
+      <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4" />
+      <import addon="kodi.binary.global.general" minversion="1.0.4" version="1.0.6" />
+      <import addon="kodi.binary.global.gui" minversion="5.15.0" version="5.15.1" />
+      <import addon="kodi.binary.global.filesystem" minversion="1.1.11" version="1.1.11" />
+      <import addon="kodi.binary.global.network" minversion="1.0.0" version="1.0.4" />
+      <import addon="kodi.binary.global.tools" minversion="1.0.0" version="1.0.4" />
+      <import addon="kodi.binary.instance.pvr" minversion="9.2.0" version="9.2.0" />
+      <import addon="xbmc.python" version="3.0.0" minversion="3.0.0" />
+      <import addon="inputstream.ffmpegdirect" minversion="22.0.0" />
+    </requires>
+    <extension point="kodi.pvrclient" library_android="libpvr.satip.so" />
+    <extension point="xbmc.service" library="resources/lib/satip_setup_service.py" start="login" />
+    <extension point="xbmc.addon.metadata">
+      <platform>android-aarch64</platform>
+      <license>GPL-2.0-or-later</license>
+      <source>https://github.com/blauesgruen/pvr.satip</source>
+      <forum>https://forum.kodi.tv/forumdisplay.php?fid=215</forum>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+      <summary lang="en_GB">Kodi PVR addon for SAT&gt;IP support.</summary>
+      <summary lang="de_DE">Kodi-PVR-Addon fuer SAT&gt;IP-Unterstuetzung.</summary>
+      <description lang="en_GB">SAT&gt;IP PVR client for Kodi with automatic server discovery, channel import, logos and EPG support for FRITZ!Box and other SAT&gt;IP servers.</description>
+      <description lang="de_DE">SAT&gt;IP-PVR-Client fuer Kodi mit automatischer Servererkennung, Senderimport, Logos und EPG-Unterstuetzung fuer FRITZ!Box und andere SAT&gt;IP-Server.</description>
+      <news lang="en_GB">v0.1.17 reuses a valid persisted SAT&gt;IP EPG cache after long Kodi shutdowns. Cache age alone no longer causes a global fallback scan; missing window coverage is refreshed separately.</news>
+      <news lang="de_DE">v0.1.17 verwendet einen gueltigen gespeicherten SAT&gt;IP-EPG-Cache auch nach laengerem Kodi-Ausschalten wieder. Das Cache-Alter allein loest keinen globalen Fallback-Scan mehr aus; fehlende Zeitfenster-Abdeckung wird getrennt aktualisiert.</news>
+      <disclaimer lang="en_GB">This addon is under active development. Playback quality depends on server compatibility, network stability and source data quality.</disclaimer>
+      <disclaimer lang="de_DE">Dieses Addon wird aktiv weiterentwickelt. Die Wiedergabequalitaet haengt von Server-Kompatibilitaet, Netzwerkstabilitaet und Quelldatenqualitaet ab.</disclaimer>
+      <size>5282329</size>
+      <path>android-aarch64/pvr.satip-0.1.17.zip</path>
+    </extension>
+  </addon>
+  <addon id="pvr.satip" version="0.1.17" name="SAT&gt;IP Client" provider-name="blauesgruen (based on work by nightik and Ross Nicholson)">
+    <requires>
+      <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4" />
+      <import addon="kodi.binary.global.general" minversion="1.0.4" version="1.0.6" />
+      <import addon="kodi.binary.global.gui" minversion="5.15.0" version="5.15.1" />
+      <import addon="kodi.binary.global.filesystem" minversion="1.1.11" version="1.1.11" />
+      <import addon="kodi.binary.global.network" minversion="1.0.0" version="1.0.4" />
+      <import addon="kodi.binary.global.tools" minversion="1.0.0" version="1.0.4" />
+      <import addon="kodi.binary.instance.pvr" minversion="9.2.0" version="9.2.0" />
+      <import addon="xbmc.python" version="3.0.0" minversion="3.0.0" />
+      <import addon="inputstream.ffmpegdirect" minversion="22.0.0" />
+    </requires>
+    <extension point="kodi.pvrclient" library_android="libpvr.satip.so" />
+    <extension point="xbmc.service" library="resources/lib/satip_setup_service.py" start="login" />
+    <extension point="xbmc.addon.metadata">
+      <platform>android-armv7</platform>
+      <license>GPL-2.0-or-later</license>
+      <source>https://github.com/blauesgruen/pvr.satip</source>
+      <forum>https://forum.kodi.tv/forumdisplay.php?fid=215</forum>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+      <summary lang="en_GB">Kodi PVR addon for SAT&gt;IP support.</summary>
+      <summary lang="de_DE">Kodi-PVR-Addon fuer SAT&gt;IP-Unterstuetzung.</summary>
+      <description lang="en_GB">SAT&gt;IP PVR client for Kodi with automatic server discovery, channel import, logos and EPG support for FRITZ!Box and other SAT&gt;IP servers.</description>
+      <description lang="de_DE">SAT&gt;IP-PVR-Client fuer Kodi mit automatischer Servererkennung, Senderimport, Logos und EPG-Unterstuetzung fuer FRITZ!Box und andere SAT&gt;IP-Server.</description>
+      <news lang="en_GB">v0.1.17 reuses a valid persisted SAT&gt;IP EPG cache after long Kodi shutdowns. Cache age alone no longer causes a global fallback scan; missing window coverage is refreshed separately.</news>
+      <news lang="de_DE">v0.1.17 verwendet einen gueltigen gespeicherten SAT&gt;IP-EPG-Cache auch nach laengerem Kodi-Ausschalten wieder. Das Cache-Alter allein loest keinen globalen Fallback-Scan mehr aus; fehlende Zeitfenster-Abdeckung wird getrennt aktualisiert.</news>
+      <disclaimer lang="en_GB">This addon is under active development. Playback quality depends on server compatibility, network stability and source data quality.</disclaimer>
+      <disclaimer lang="de_DE">Dieses Addon wird aktiv weiterentwickelt. Die Wiedergabequalitaet haengt von Server-Kompatibilitaet, Netzwerkstabilitaet und Quelldatenqualitaet ab.</disclaimer>
+      <size>5230033</size>
+      <path>android-armv7/pvr.satip-0.1.17.zip</path>
+    </extension>
+  </addon>
+  <addon id="pvr.satip.coreelec-no" version="0.1.17" name="SAT&gt;IP Client - CoreELEC-no" provider-name="blauesgruen (based on work by nightik and Ross Nicholson)">
+    <requires>
+      <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4" />
+      <import addon="kodi.binary.global.general" minversion="1.0.4" version="1.0.6" />
+      <import addon="kodi.binary.global.gui" minversion="5.15.0" version="5.15.1" />
+      <import addon="kodi.binary.global.filesystem" minversion="1.1.11" version="1.1.11" />
+      <import addon="kodi.binary.global.network" minversion="1.0.0" version="1.0.4" />
+      <import addon="kodi.binary.global.tools" minversion="1.0.0" version="1.0.4" />
+      <import addon="kodi.binary.instance.pvr" minversion="9.2.0" version="9.2.0" />
+      <import addon="xbmc.python" version="3.0.0" minversion="3.0.0" />
+      <import addon="inputstream.ffmpegdirect" minversion="22.0.0" />
+    </requires>
+    <extension point="kodi.pvrclient" library_linux="pvr.satip.so.0.1.17" />
+    <extension point="xbmc.service" library="resources/lib/satip_setup_service.py" start="login" />
+    <extension point="xbmc.addon.metadata">
+      <platform>linux</platform>
+      <license>GPL-2.0-or-later</license>
+      <source>https://github.com/blauesgruen/pvr.satip</source>
+      <forum>https://forum.kodi.tv/forumdisplay.php?fid=215</forum>
+      <assets>
+        <icon>resources/icon.png</icon>
+      </assets>
+      <summary lang="en_GB">Kodi PVR addon for SAT&gt;IP support.</summary>
+      <summary lang="de_DE">Kodi-PVR-Addon fuer SAT&gt;IP-Unterstuetzung.</summary>
+      <description lang="en_GB">SAT&gt;IP PVR client for Kodi with automatic server discovery, channel import, logos and EPG support for FRITZ!Box and other SAT&gt;IP servers.</description>
+      <description lang="de_DE">SAT&gt;IP-PVR-Client fuer Kodi mit automatischer Servererkennung, Senderimport, Logos und EPG-Unterstuetzung fuer FRITZ!Box und andere SAT&gt;IP-Server.</description>
+      <news lang="en_GB">v0.1.17 reuses a valid persisted SAT&gt;IP EPG cache after long Kodi shutdowns. Cache age alone no longer causes a global fallback scan; missing window coverage is refreshed separately.</news>
+      <news lang="de_DE">v0.1.17 verwendet einen gueltigen gespeicherten SAT&gt;IP-EPG-Cache auch nach laengerem Kodi-Ausschalten wieder. Das Cache-Alter allein loest keinen globalen Fallback-Scan mehr aus; fehlende Zeitfenster-Abdeckung wird getrennt aktualisiert.</news>
+      <disclaimer lang="en_GB">This addon is under active development. Playback quality depends on server compatibility, network stability and source data quality.</disclaimer>
+      <disclaimer lang="de_DE">Dieses Addon wird aktiv weiterentwickelt. Die Wiedergabequalitaet haengt von Server-Kompatibilitaet, Netzwerkstabilitaet und Quelldatenqualitaet ab.</disclaimer>
+      <size>1396023</size>
+      <path>coreelec-no/pvr.satip.coreelec-no-0.1.17.zip</path>
+    </extension>
+  </addon>
+  <addon id="pvr.satip.libreelec-rpi4-aarch64" version="0.1.17" name="SAT&gt;IP Client - LibreELEC RPi4 aarch64" provider-name="blauesgruen (based on work by nightik and Ross Nicholson)">
+    <requires>
+      <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4" />
+      <import addon="kodi.binary.global.general" minversion="1.0.4" version="1.0.6" />
+      <import addon="kodi.binary.global.gui" minversion="5.15.0" version="5.15.1" />
+      <import addon="kodi.binary.global.filesystem" minversion="1.1.11" version="1.1.11" />
+      <import addon="kodi.binary.global.network" minversion="1.0.0" version="1.0.4" />
+      <import addon="kodi.binary.global.tools" minversion="1.0.0" version="1.0.4" />
+      <import addon="kodi.binary.instance.pvr" minversion="9.2.0" version="9.2.0" />
+      <import addon="xbmc.python" version="3.0.0" minversion="3.0.0" />
+      <import addon="inputstream.ffmpegdirect" minversion="22.0.0" />
+    </requires>
+    <extension point="kodi.pvrclient" library_linux="pvr.satip.so.0.1.17" />
+    <extension point="xbmc.service" library="resources/lib/satip_setup_service.py" start="login" />
+    <extension point="xbmc.addon.metadata">
+      <platform>linux</platform>
+      <license>GPL-2.0-or-later</license>
+      <source>https://github.com/blauesgruen/pvr.satip</source>
+      <forum>https://forum.kodi.tv/forumdisplay.php?fid=215</forum>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+      <summary lang="en_GB">Kodi PVR addon for SAT&gt;IP support.</summary>
+      <summary lang="de_DE">Kodi-PVR-Addon fuer SAT&gt;IP-Unterstuetzung.</summary>
+      <description lang="en_GB">SAT&gt;IP PVR client for Kodi with automatic server discovery, channel import, logos and EPG support for FRITZ!Box and other SAT&gt;IP servers.</description>
+      <description lang="de_DE">SAT&gt;IP-PVR-Client fuer Kodi mit automatischer Servererkennung, Senderimport, Logos und EPG-Unterstuetzung fuer FRITZ!Box und andere SAT&gt;IP-Server.</description>
+      <news lang="en_GB">v0.1.17 reuses a valid persisted SAT&gt;IP EPG cache after long Kodi shutdowns. Cache age alone no longer causes a global fallback scan; missing window coverage is refreshed separately.</news>
+      <news lang="de_DE">v0.1.17 verwendet einen gueltigen gespeicherten SAT&gt;IP-EPG-Cache auch nach laengerem Kodi-Ausschalten wieder. Das Cache-Alter allein loest keinen globalen Fallback-Scan mehr aus; fehlende Zeitfenster-Abdeckung wird getrennt aktualisiert.</news>
+      <disclaimer lang="en_GB">This addon is under active development. Playback quality depends on server compatibility, network stability and source data quality.</disclaimer>
+      <disclaimer lang="de_DE">Dieses Addon wird aktiv weiterentwickelt. Die Wiedergabequalitaet haengt von Server-Kompatibilitaet, Netzwerkstabilitaet und Quelldatenqualitaet ab.</disclaimer>
+      <size>1340225</size>
+      <path>libreelec-rpi4-aarch64/pvr.satip.libreelec-rpi4-aarch64-0.1.17.zip</path>
+    </extension>
+  </addon>
+  <addon id="pvr.satip.linux-x86_64" version="0.1.17" name="SAT&gt;IP Client - Linux x86_64" provider-name="blauesgruen (based on work by nightik and Ross Nicholson)">
+    <requires>
+      <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4" />
+      <import addon="kodi.binary.global.general" minversion="1.0.4" version="1.0.6" />
+      <import addon="kodi.binary.global.gui" minversion="5.15.0" version="5.15.1" />
+      <import addon="kodi.binary.global.filesystem" minversion="1.1.11" version="1.1.11" />
+      <import addon="kodi.binary.global.network" minversion="1.0.0" version="1.0.4" />
+      <import addon="kodi.binary.global.tools" minversion="1.0.0" version="1.0.4" />
+      <import addon="kodi.binary.instance.pvr" minversion="9.2.0" version="9.2.0" />
+      <import addon="xbmc.python" version="3.0.0" minversion="3.0.0" />
+      <import addon="inputstream.ffmpegdirect" minversion="22.0.0" />
+    </requires>
+    <extension point="kodi.pvrclient" library_linux="pvr.satip.so.0.1.17" />
+    <extension point="xbmc.service" library="resources/lib/satip_setup_service.py" start="login" />
+    <extension point="xbmc.addon.metadata">
+      <platform>linux</platform>
+      <license>GPL-2.0-or-later</license>
+      <source>https://github.com/blauesgruen/pvr.satip</source>
+      <forum>https://forum.kodi.tv/forumdisplay.php?fid=215</forum>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+      <summary lang="en_GB">Kodi PVR addon for SAT&gt;IP support.</summary>
+      <summary lang="de_DE">Kodi-PVR-Addon fuer SAT&gt;IP-Unterstuetzung.</summary>
+      <description lang="en_GB">SAT&gt;IP PVR client for Kodi with automatic server discovery, channel import, logos and EPG support for FRITZ!Box and other SAT&gt;IP servers.</description>
+      <description lang="de_DE">SAT&gt;IP-PVR-Client fuer Kodi mit automatischer Servererkennung, Senderimport, Logos und EPG-Unterstuetzung fuer FRITZ!Box und andere SAT&gt;IP-Server.</description>
+      <news lang="en_GB">v0.1.17 reuses a valid persisted SAT&gt;IP EPG cache after long Kodi shutdowns. Cache age alone no longer causes a global fallback scan; missing window coverage is refreshed separately.</news>
+      <news lang="de_DE">v0.1.17 verwendet einen gueltigen gespeicherten SAT&gt;IP-EPG-Cache auch nach laengerem Kodi-Ausschalten wieder. Das Cache-Alter allein loest keinen globalen Fallback-Scan mehr aus; fehlende Zeitfenster-Abdeckung wird getrennt aktualisiert.</news>
+      <disclaimer lang="en_GB">This addon is under active development. Playback quality depends on server compatibility, network stability and source data quality.</disclaimer>
+      <disclaimer lang="de_DE">Dieses Addon wird aktiv weiterentwickelt. Die Wiedergabequalitaet haengt von Server-Kompatibilitaet, Netzwerkstabilitaet und Quelldatenqualitaet ab.</disclaimer>
+      <size>1536078</size>
+      <path>linux-x86_64/pvr.satip.linux-x86_64-0.1.17.zip</path>
+    </extension>
+  </addon>
+  <addon id="repository.bg" version="0.4.0" name="BG-Repository" provider-name="blauesgruen">
+    <extension point="xbmc.addon.repository" name="BG-Repository">
+      <dir minversion="21.0.0" maxversion="21.9.9">
+        <info compressed="false">https://blauesgruen.github.io/BG-Repository/omega/addons.xml</info>
+        <checksum>https://blauesgruen.github.io/BG-Repository/omega/addons.xml.md5</checksum>
+        <datadir>https://blauesgruen.github.io/BG-Repository/omega/</datadir>
+        <hashes>sha256</hashes>
+      </dir>
+      <dir minversion="21.90.0" maxversion="22.89.999">
+        <info compressed="false">https://blauesgruen.github.io/BG-Repository/piers/addons.xml</info>
+        <checksum>https://blauesgruen.github.io/BG-Repository/piers/addons.xml.md5</checksum>
+        <datadir>https://blauesgruen.github.io/BG-Repository/piers/</datadir>
+        <hashes>sha256</hashes>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Install and update add-ons from BG-Repository.</summary>
+      <summary lang="de_DE">Add-ons aus dem BG-Repository installieren und aktualisieren.</summary>
+      <description lang="en_GB">Kodi repository for selected add-ons and platform-specific packages.</description>
+      <description lang="de_DE">Kodi-Repository fuer ausgewaehlte Add-ons und plattformspezifische Pakete.</description>
+      <platform>all</platform>
+      <license>GPL-2.0-or-later</license>
+      <source>https://github.com/blauesgruen/BG-Repository</source>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+      <size>342900</size>
+      <path>repository.bg/repository.bg-0.4.0.zip</path>
+    </extension>
+  </addon>
+  <addon id="script.skinhelper.ping" name="Skinhelper PING" version="4.1.2" provider-name="PvD, blauesgruen + KI, rewrite from _Andy_">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0" />
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+      <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" />
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Skinhelper add-on that shows network device status</summary>
+      <summary lang="de_DE">Zeigt den Status Ihrer Netzwerkgeräte an</summary>
+      <description lang="en_GB">Skin helper add-on for Kodi 19 and later, including Kodi 22 Piers. It pings up to ten configured devices and exposes their state as skin properties in Window(10000). Configure devices manually or discover devices on the local IPv4 network with the network scan. A skin integration is required to display the properties. An optional background service refreshes states every 10 seconds. Wake-on-LAN is supported. See the README for details.</description>
+      <description lang="de_DE">Skinhelper-Addon für Kodi 19 und neuer, einschließlich Kodi 22 Piers. Es pingt bis zu zehn konfigurierte Geräte an und stellt ihren Status als Skin-Eigenschaften in Window(10000) bereit. Geräte können manuell eingetragen oder über die Suche im lokalen IPv4-Netz ermittelt werden. Zur Anzeige ist eine Skin-Integration erforderlich. Ein optionaler Hintergrunddienst aktualisiert den Status alle 10 Sekunden. Wake-on-LAN wird unterstützt. Details stehen in der README.</description>
+      <platform>all</platform>
+      <license>GPL-3.0-or-later</license>
+      <source>https://github.com/blauesgruen/script.skinhelper.ping</source>
+      <forum>https://www.kodinerds.net/thread/55406-release-skinhelper-ping/?postID=360349&amp;highlight=skinhelper%2Bping#post360349</forum>
+      <news>v4.1.2: Add a confirmed per-device removal action in settings.</news>
+      <assets>
+        <icon>icon.png</icon>
+        <fanart>fanart.jpg</fanart>
+      </assets>
+      <size>1522418</size>
+      <path>script.skinhelper.ping-4.1.2.zip</path>
+    </extension>
+  </addon>
+  <addon id="pvr.satip" version="0.1.17" name="SAT&gt;IP Client" provider-name="blauesgruen (based on work by nightik and Ross Nicholson)">
+    <requires>
+      <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4" />
+      <import addon="kodi.binary.global.general" minversion="1.0.4" version="1.0.6" />
+      <import addon="kodi.binary.global.gui" minversion="5.15.0" version="5.15.1" />
+      <import addon="kodi.binary.global.filesystem" minversion="1.1.11" version="1.1.11" />
+      <import addon="kodi.binary.global.network" minversion="1.0.0" version="1.0.4" />
+      <import addon="kodi.binary.global.tools" minversion="1.0.0" version="1.0.4" />
+      <import addon="kodi.binary.instance.pvr" minversion="9.2.0" version="9.2.0" />
+      <import addon="xbmc.python" version="3.0.0" minversion="3.0.0" />
+      <import addon="inputstream.ffmpegdirect" minversion="22.0.0" />
+    </requires>
+    <extension point="kodi.pvrclient" library_windows="pvr.satip.dll" />
+    <extension point="xbmc.service" library="resources/lib/satip_setup_service.py" start="login" />
+    <extension point="xbmc.addon.metadata">
+      <platform>windows-x86_64</platform>
+      <license>GPL-2.0-or-later</license>
+      <source>https://github.com/blauesgruen/pvr.satip</source>
+      <forum>https://forum.kodi.tv/forumdisplay.php?fid=215</forum>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+      <summary lang="en_GB">Kodi PVR addon for SAT&gt;IP support.</summary>
+      <summary lang="de_DE">Kodi-PVR-Addon fuer SAT&gt;IP-Unterstuetzung.</summary>
+      <description lang="en_GB">SAT&gt;IP PVR client for Kodi with automatic server discovery, channel import, logos and EPG support for FRITZ!Box and other SAT&gt;IP servers.</description>
+      <description lang="de_DE">SAT&gt;IP-PVR-Client fuer Kodi mit automatischer Servererkennung, Senderimport, Logos und EPG-Unterstuetzung fuer FRITZ!Box und andere SAT&gt;IP-Server.</description>
+      <news lang="en_GB">v0.1.17 reuses a valid persisted SAT&gt;IP EPG cache after long Kodi shutdowns. Cache age alone no longer causes a global fallback scan; missing window coverage is refreshed separately.</news>
+      <news lang="de_DE">v0.1.17 verwendet einen gueltigen gespeicherten SAT&gt;IP-EPG-Cache auch nach laengerem Kodi-Ausschalten wieder. Das Cache-Alter allein loest keinen globalen Fallback-Scan mehr aus; fehlende Zeitfenster-Abdeckung wird getrennt aktualisiert.</news>
+      <disclaimer lang="en_GB">This addon is under active development. Playback quality depends on server compatibility, network stability and source data quality.</disclaimer>
+      <disclaimer lang="de_DE">Dieses Addon wird aktiv weiterentwickelt. Die Wiedergabequalitaet haengt von Server-Kompatibilitaet, Netzwerkstabilitaet und Quelldatenqualitaet ab.</disclaimer>
+      <size>1178036</size>
+      <path>windows-x86_64/pvr.satip-0.1.17.zip</path>
+    </extension>
+  </addon>
+  
+  
+  
+  
+
+
+
+
+<addon id="service.soloist.native" name="Soloist for Spotify" version="0.3.65" provider-name="blauesgruen">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+    <import addon="inputstream.ffmpegdirect" version="22.0.0" />
+  </requires>
+  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.python.script" library="menu.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.python.pluginsource" library="stream.py">
+    <provides>audio</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Spotify Connect für Kodi mit dem offiziellen Spotify Soloist (CoreELEC 22)</summary>
+    <summary lang="en_GB">Spotify Connect for Kodi using the official Spotify Soloist (CoreELEC 22)</summary>
+    <description lang="de_DE">Macht Kodi zum Spotify-Connect-Gerät: in der Spotify-App auswählen, die Wiedergabe läuft über Kodi. Verwaltet den offiziellen Spotify-Soloist-Prozess und übergibt dessen Wiedergabe mit Titel-/Interpretmetadaten an Kodi. Die aktuelle Integration ist noch nicht auf dem Zielgerät abgenommen; keine Supportfreigabe.</description>
+    <description lang="en_GB">Turns Kodi into a Spotify Connect device: pick it in the Spotify app and playback runs through Kodi. Manages the official Spotify Soloist process and passes playback with title and artist metadata to Kodi. This integration has not yet passed target-device acceptance; not a support release.</description>
+    <platform>linux</platform>
+    <license>GPL-2.0-only</license>
+    <source>https://github.com/blauesgruen/service.soloist</source>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.png</fanart>
+    </assets>
+    <size>2809841</size>
+    <path>service.soloist.native/service.soloist.native-0.3.65.zip</path>
+  </extension>
+</addon>
+</addons>

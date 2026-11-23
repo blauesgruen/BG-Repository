@@ -1,0 +1,38 @@
+{
+  "repository": {
+    "id": "repository.bg",
+    "name": "BG-Repository",
+    "version": "0.4.0",
+    "providerName": "blauesgruen",
+    "baseUrl": "https://blauesgruen.github.io/BG-Repository",
+    "summary": {
+      "en_GB": "Install and update add-ons from BG-Repository.",
+      "de_DE": "Add-ons aus dem BG-Repository installieren und aktualisieren."
+    },
+    "description": {
+      "en_GB": "Kodi repository for selected add-ons and platform-specific packages.",
+      "de_DE": "Kodi-Repository fuer ausgewaehlte Add-ons und plattformspezifische Pakete."
+    },
+    "license": "GPL-2.0-or-later",
+    "source": "https://github.com/blauesgruen/BG-Repository"
+  },
+  "hashes": "sha256",
+  "feeds": [
+    {
+      "name": "Omega",
+      "key": "omega",
+      "path": "omega",
+      "minversion": "21.0.0",
+      "maxversion": "21.9.9",
+      "repositoryVersion": "0.3.1"
+    },
+    {
+      "name": "Piers",
+      "key": "piers",
+      "path": "piers",
+      "minversion": "21.90.0",
+      "maxversion": "22.89.999",
+      "repositoryVersion": "0.4.0"
+    }
+  ]
+}
